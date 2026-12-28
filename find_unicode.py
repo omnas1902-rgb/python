@@ -48,14 +48,26 @@ a = "12"
 b = float(a)
 print((b)) #float
 
-a = 12
-b = 12.5
-c = 12 + 5j
-d = True
+# a = 12
+# b = 12.5
+# c = 12 + 5j
+# d = True
 
-a = str(a)
-b =str(b)
-c =str(c)
-d = str(d)
-print((a), (b), (c), (d))
+#a = str(a)
+#b =str(b)
+#c =str(c)
+#d = str(d)
+#print((a), (b), (c), (d))
 
+a=12
+b = 0
+c = 12.5
+d = 0.0
+e = " "
+f = "hello"
+print(bool(a)) #True
+print(bool(b)) #False
+print(bool(c)) #True
+print(bool(d)) #False
+print(bool(e)) #False
+print(bool(f)) #True
