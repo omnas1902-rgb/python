@@ -23,3 +23,39 @@ print(a[6:9:1])
 print(a[14:17:1])
 #print(hello)
 print(a[0:5:1])
+
+#type conversion
+
+#a = "18"
+#b = int(a)
+#print(type(b)) #int
+#print(type(a)) #str
+a = 5
+#a = 12.5
+#a = 1234
+#print((a)) #interpreter language
+#a = 12.5
+#a = int(a)
+#print((a)) 
+a = "12.5"
+#b = int(a)
+#print(type(b)) #you can convert string if it is integer 
+# you can convert float values to int
+b = float(a)
+print ((b)) #float
+
+a = "12"
+b = float(a)
+print((b)) #float
+
+a = 12
+b = 12.5
+c = 12 + 5j
+d = True
+
+a = str(a)
+b =str(b)
+c =str(c)
+d = str(d)
+print((a), (b), (c), (d))
+
