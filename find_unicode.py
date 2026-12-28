@@ -72,3 +72,7 @@ print(bool(d)) #False
 print(bool(e)) #False
 print(bool(f)) #True
 #false = (0, 0.0, " ", [], (), {})
+#impicit type conversion
+a = 12
+
+print(a/2)# float
